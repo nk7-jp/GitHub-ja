@@ -13,6 +13,7 @@ GitHub-ja は、GitHub の **ボタンやメニューなど決まった文言だ
 | 日本語化 | `New issue` → **新しいイシュー**、`Settings` → **設定** |
 | 用語の説明 | 点線の付いた言葉にカーソルを乗せると、意味とたとえが出る |
 | 訳さないもの | README、コード、コメント、イシューや PR の題名、コミットメッセージ、ファイル名、ユーザー名、検索欄 |
+| Git の動き早見表 | merge・rebase・reset・stash など 12 のコマンドで、コミットやブランチの動きをアニメーションの図で見られる（ツールバーのアイコンから開く） |
 | 機械翻訳（任意） | 変更履歴のお知らせなど辞書にない文章を、Chrome 内蔵の翻訳（端末の中で動く Translator API）で日本語に。「訳」の印にカーソルで原文 |
 | 通信 | なし。ページの内容を外部に送りません（機械翻訳の言語パックだけ、初回に Chrome がダウンロード） |
 
@@ -42,6 +43,7 @@ extension/
   src/content.js  … GitHub のページを訳す本体
   popup/          … ツールバーのアイコンを押したときの設定画面
   welcome/        … インストール直後に開く最初の設定画面
+  cheatsheet/     … Git の動き早見表（図の場面は cheatsheet.js の GROUPS に書く）
   src/background.js … インストールしたときに最初の設定画面を開く
 test/run.js, mt.js … jsdom のテスト（cd test && npm i && node run.js && node mt.js）
 ```

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Git の動き早見表 — GitHub-ja</title>
+	<link rel="icon" href="../icons/icon32.png" />
+	<link rel="stylesheet" href="cheatsheet.css" />
+</head>
+<body>
+	<main>
+		<header>
+			<img src="../icons/icon128.png" alt="" width="56" height="56" />
+			<div>
+				<h1>Git の動き早見表</h1>
+				<p>よく使う 12 のコマンドで、コミットやブランチがどう動くかを図で見られます。丸がコミット、線が「親子のつながり」、四角い札がブランチです。</p>
+			</div>
+			<button type="button" id="pauseAll" class="ghost">すべて止める</button>
+		</header>
+
+		<nav class="legend" aria-label="図の見かた">
+			<span><i class="dot main"></i>main のコミット</span>
+			<span><i class="dot feat"></i>別ブランチのコミット</span>
+			<span><i class="dot new"></i>新しくできたコミット</span>
+			<span><i class="dot ghost"></i>使われなくなったコミット</span>
+			<span><i class="chip"></i>コミットしていない変更</span>
+		</nav>
+
+		<div class="grid" id="cards"></div>
+
+		<footer>
+			図はこの拡張機能のオリジナルです。
+			<a href="https://github.com/nk7-jp/GitHub-ja/issues/new" target="_blank" rel="noopener">間違いや追加してほしいコマンドを送る</a>
+		</footer>
+	</main>
+	<script src="cheatsheet.js"></script>
+</body>
+</html>
